@@ -6,6 +6,8 @@ return [
 
     'app_secret' => env('TIKTOK_SHOP_APP_SECRET'),
 
+    'service_id' => env('TIKTOK_SHOP_SERVICE_ID'),
+
     'redirect_uri' => env(
         'TIKTOK_SHOP_REDIRECT_URI',
         'https://apitoktok.udumbara.my.id/api/tiktok/callback'

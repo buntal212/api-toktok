@@ -19,10 +19,11 @@ class TikTokAuthController extends Controller
             'tiktok_oauth_state' => $state,
         ]);
 
-        $url = 'https://partner.tiktokshop.com/open/authorize?' . http_build_query([
-            'service_id' => config('tiktok.app_key'),
-            'state' => $state,
-        ]);
+        $url = 'https://services.tiktokshop.com/open/authorize?' . http_build_query([
+        'service_id' => config('tiktok.service_id'),
+        'state' => $state,
+    ]);
+
 
         return redirect()->away($url);
     }
